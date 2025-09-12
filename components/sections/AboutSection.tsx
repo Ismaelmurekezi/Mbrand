@@ -37,7 +37,7 @@ export function AboutSection() {
             <Card className="p-8 bg-card border-border">
               <div className="relative w-80 h-80 mx-auto">
                 <Image
-                  src="/professional-headshot-of-ui-ux-designer.jpg"
+                  src="/professional-headshot-of-ui-ux-designer.JPG"
                   alt="Murekezi Ismael"
                   fill
                   className="rounded-lg object-cover"
